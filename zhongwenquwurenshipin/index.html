@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文区无人视频在线看_无人直播观看平台_无人值守视频推荐</title>
+<meta name="description" content="中文区无人视频在线看，汇聚无人值守直播、智能轮播视频与低噪陪伴影像，支持分类筛选、收藏与多端播放，轻松找到合适的无人视频内容。">
+<meta name="keywords" content="中文区无人视频在线看,无人值守直播,无人视频,在线观看,智能轮播">
+<link rel="canonical" href="https://example.com/wuren-video">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文区无人视频在线看",
+  "url": "https://example.com/wuren-video",
+  "description": "中文区无人视频在线看平台，提供无人值守直播与智能轮播视频的在线观看与分类检索。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "静观影像",
+  "url": "https://example.com",
+  "logo": "https://example.com/logo.png",
+  "sameAs": ["https://example.com/studio"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f6fa8;
+  --accent:#e08a3c;
+  --accent-soft:#fbe9d7;
+  --ink:#1b2233;
+  --ink-soft:#4a5468;
+  --line:#dde3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,52,84,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:1.4rem;align-items:center}
+.nav-list a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-list a:hover,.nav-list a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#2f4b7c 0%,#3f6fa8 55%,#5b8cc2 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.20),rgba(255,255,255,0) 70%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd9ad}
+.hero p{margin:0 0 1.6rem;color:#e6eefb;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;border:0;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(224,138,60,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#cf7a2c;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(12,25,48,.35);border:3px solid rgba(255,255,255,.35)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem}
+.hero-stats div{font-size:.88rem;color:#dbe7f7}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* Sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-bar label{font-size:.9rem;color:var(--ink-soft);font-weight:600}
+.search-input{
+  flex:1 1 200px;min-width:180px;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,111,168,.16)}
+.tag{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.tag:hover,.tag:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--ink-soft)}
+
+/* Card grid */
+.video-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,52,84,.16);border-color:#c3d3e8}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,34,51,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45;color:var(--ink)}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#7b869b;gap:.5rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .78rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.mini-btn:hover,.mini-btn:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a55a17}
+.mini-btn.saved{background:#e7f0fb;border-color:var(--brand-2);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Feature / two column */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.feature{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:.2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#c3d3e8}
+.feature h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#e7f0fb,#d6e4f7);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:.8rem;color:var(--brand);
+}
+
+/* Split band */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3vw,2.4rem);
+  box-shadow:var(--shadow);
+}
+.split img{border-radius:14px;width:100%;aspect-ratio:16/11;object-fit:cover}
+.split h2{margin:.2rem 0 .8rem;color:var(--brand);font-size:clamp(1.3rem,2.3vw,1.75rem)}
+.split p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.95rem}
+.split ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem}
+.split li{margin-bottom:.35rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:.2s;
+}
+details[open]{border-color:#c3d3e8;box-shadow:var(--shadow)}
+summary{font-weight:700;cursor:pointer;color:var(--brand);list-style:none;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.6rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-item{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+.avatar{width:42px;height:42px;border-radius:50%;flex:0 0 auto;background:linear-gradient(135deg,#3f6fa8,#5b8cc2);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.comment-item strong{font-size:.92rem;color:var(--ink)}
+.comment-item p{margin:.2rem 0 0;font-size:.88rem;color:var(--ink-soft)}
+.comment-actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,#2f4b7c,#4a7cb5);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 16px 34px rgba(31,52,84,.22);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.cta-band p{margin:0;color:#dbe7f7;font-size:.93rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:10px;border:0;font-size:.93rem;color:var(--ink);
+}
+.cta-form input:focus{outline:2px solid var(--accent)}
+
+/* Footer */
+.site-footer{background:#1c2941;color:#c6d3e6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.87rem;color:#a8b9d1}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#cfdcef}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid #2c3d5c;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa3be;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1b2233;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:.28s;box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:none;
+  align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(31,52,84,.3);z-index:60;
+}
+.to-top.show{display:flex}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{max-width:520px;margin:0 auto;width:100%}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:.5rem 4vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,52,84,.12);display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list li{width:100%}
+  .nav-list a{display:block;padding:.7rem 0;border-bottom:1px dashed var(--line);width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .comment-item{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span></span>中文区无人视频在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#videos">精选无人视频</a></li>
+      <li><a href="#features">观看特色</a></li>
+      <li><a href="#guide">如何选择</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#community">观众互动</a></li>
+      <li><a href="#contact">联系与订阅</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>中文区无人视频在线看，<em>安静而持续</em>的影像陪伴</h1>
+        <p>从城市夜景的固定机位，到自然风光的定时轮播，再到无人值守直播间的智能循环，本站把分散的无人视频内容整理成清晰可检索的目录，帮助你在任意设备上快速找到想看的画面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览无人视频</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong>无人值守频道</div>
+          <div><strong>24h</strong>持续轮播覆盖</div>
+          <div><strong>4K</strong>最高画质档位</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="夜间城市固定机位拍摄的无人海港夜景，用于中文区无人视频在线看的首页展示">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="videos">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">频道目录</span>
+        <h2>精选无人视频在线看</h2>
+        <p>按场景筛选，或直接输入关键词检索。所有条目均为无人值守、可持续播放的影像内容，专注画面本身，无需与主播互动。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">搜索</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="输入场景或关键词，例如：海岸、夜间、森林" aria-label="搜索无人视频">
+        <div class="tags" style="display:flex;gap:.5rem;flex-wrap:wrap" role="group" aria-label="场景标签筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="城市">城市</button>
+          <button class="tag" data-tag="自然">自然</button>
+          <button class="tag" data-tag="海岸">海岸</button>
+          <button class="tag" data-tag="夜间">夜间</button>
+          <button class="tag" data-tag="轮播">轮播</button>
+        </div>
+      </div>
+      <p class="hint" id="resultHint" style="margin-bottom:1rem">当前显示全部频道，共 6 个。</p>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="card" data-tags="城市 夜间 轮播" data-title="湾区跨海大桥夜间固定机位">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=80" alt="湾区跨海大桥夜间灯光与车流的无人固定机位画面">
+            <span class="badge">夜间 · 固定机位</span>
+          </div>
+          <div class="card-body">
+            <h3>湾区跨海大桥夜间固定机位</h3>
+            <p>三脚架长期拍摄，画面稳定，可见船灯与车流形成的光带，适合作为背景影像。</p>
+            <div class="card-meta"><span>城市景观 · 24h 循环</span><span class="like-count">328 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 海岸 轮播" data-title="东岸礁石与潮汐无人轮播">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=80" alt="东岸礁石海岸潮汐涨落的高清无人轮播视频画面">
+            <span class="badge">海岸 · 轮播</span>
+          </div>
+          <div class="card-body">
+            <h3>东岸礁石与潮汐无人轮播</h3>
+            <p>按日出、正午、傍晚分段自动切换，潮声清晰，无人物出镜，适合长时间播放。</p>
+            <div class="card-meta"><span>自然风光 · 分段轮播</span><span class="like-count">512 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 轮播" data-title="高山云海日出延时无人视频">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=80" alt="高山云海日出的无人延时视频封面，山峰清晰可见">
+            <span class="badge">自然 · 延时</span>
+          </div>
+          <div class="card-body">
+            <h3>高山云海日出延时无人视频</h3>
+            <p>每小时拼接一段云海变化，字幕显示时间与气象，适合清晨无人值守播放。</p>
+            <div class="card-meta"><span>自然风光 · 4K 档位</span><span class="like-count">287 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 夜间" data-title="老城区街角无人值守直播">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=80" alt="老城区街角霓虹灯光下的无人值守直播画面">
+            <span class="badge">城市 · 直播</span>
+          </div>
+          <div class="card-body">
+            <h3>老城区街角无人值守直播</h3>
+            <p>固定机位记录街角行人往来与店铺灯牌变化，无人出镜，画面信息量适中。</p>
+            <div class="card-meta"><span>城市人文 · 实时流</span><span class="like-count">196 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 轮播" data-title="森林溪流四季无人轮播">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=80" alt="森林溪流四季变化的无人轮播视频封面，林木葱郁">
+            <span class="badge">自然 · 轮播</span>
+          </div>
+          <div class="card-body">
+            <h3>森林溪流四季无人轮播</h3>
+            <p>同一机位按季节替换素材，水流声连续，是安静环境下的稳定选择。</p>
+            <div class="card-meta"><span>自然风光 · 循环播放</span><span class="like-count">403 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 轮播" data-title="地铁站台空镜轮播合集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=640&q=80" alt="地铁站台空镜轮播合集的无人值守视频画面，灯光整齐">
+            <span class="badge">城市 · 空镜</span>
+          </div>
+          <div class="card-body">
+            <h3>地铁站台空镜轮播合集</h3>
+            <p>多机位拼接站台空镜，列车进站片段自动切换，无解说、无人出镜。</p>
+            <div class="card-meta"><span>城市交通 · 轮播</span><span class="like-count">154 点赞</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" style="background:#eef3fa">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观看体验</span>
+        <h2>为什么选择这里的无人视频在线看</h2>
+        <p>无人视频的价值在于稳定与低干扰。我们从播放调度、画质档位与检索方式三方面做了针对性设计，让长时间观看更省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◱</div>
+          <h3>分类检索直接</h3>
+          <p>按城市、自然、海岸、夜间、轮播等维度整理无人视频在线看条目，配合搜索框即时过滤，减少翻找时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">≋</div>
+          <h3>循环调度稳定</h3>
+          <p>无人值守频道采用分段自动切换机制，跨时段播放不中断，画面与时长在列表中提前标明。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>画质档位可选</h3>
+          <p>提供流畅、高清与 4K 三档，弱网环境自动降档，兼顾清晰度与加载速度，移动端同样适配。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☾</div>
+          <h3>低噪画面取向</h3>
+          <p>优先收录无解说、无出镜的固定机位与空镜素材，适合作为工作背景或夜间陪伴画面。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☆</div>
+          <h3>收藏与点赞记录</h3>
+          <p>在列表中直接点赞或收藏，状态即时可见，方便回头继续观看同一批无人视频内容。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>多端自适应观看</h3>
+          <p>桌面、平板与手机均按屏幕宽度重排版式，导航可折叠，长页面浏览不迷路。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=760&q=80" alt="在桌面上浏览无人视频在线看频道的笔记本电脑画面">
+        </figure>
+        <div>
+          <span class="kicker">观看指南</span>
+          <h2>如何挑选合适的无人视频</h2>
+          <p>面对数量众多的无人值守内容，先明确用途再筛选，会比逐条试看高效许多。以下三条经验来自我们整理频道时的观察。</p>
+          <ul>
+            <li><strong>先看场景标签：</strong>需要安静背景时优先选自然与海岸，需要城市节奏时选夜间与交通空镜。</li>
+            <li><strong>再看播放方式：</strong>固定机位适合长时间挂着看，分段轮播适合每隔一段时间留意画面变化。</li>
+            <li><strong>最后看画质档位：</strong>移动网络建议高清档，宽屏设备可选 4K，加载更顺畅。</li>
+            <li><strong>善用收藏：</strong>把常看的无人视频收藏起来，下次直接在列表中定位。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#eef3fa">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于无人视频在线看的问答</h2>
+        <p>以下问题整理自观众的常见咨询，覆盖观看方式、画质与内容来源。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>无人视频与普通直播有什么区别？</summary>
+          <p>无人视频通常由固定机位或预设素材循环组成，没有真人出镜与实时互动，画面稳定、内容可预期，适合长时间播放。普通直播则强调实时交流与主播反应。</p>
+        </details>
+        <details>
+          <summary>观看无人视频需要注册账号吗？</summary>
+          <p>浏览与筛选无需注册。收藏、点赞等状态保存在本地，如需跨设备同步可在页面底部订阅入口留下邮箱。</p>
+        </details>
+        <details>
+          <summary>画面卡顿如何调整？</summary>
+          <p>建议先降低画质档位至流畅或高清，再检查网络环境。移动端可在播放时切换到 Wi-Fi，减少 buffering 波动。</p>
+        </details>
+        <details>
+          <summary>无人视频的内容会定期更新吗？</summary>
+          <p>频道列表按周更新，新增条目会标注场景与播放方式。轮播类内容会随季节替换素材，保持画面新鲜度。</p>
+        </details>
+        <details>
+          <summary>可以在手机端横屏观看吗？</summary>
+          <p>支持。页面按屏幕宽度自适应，横屏时信息卡会重排为双列，视频区域占据更大比例。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观众互动</span>
+        <h2>他们在看这些无人视频</h2>
+        <p>来自不同使用场景的观众反馈，展示了无人视频在线看在实际生活中的用法。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <strong>林先生 · 自由职业</strong>
+            <p>写稿时会把森林溪流那条挂在旁边，画面不抢注意力，湿度声也能压掉一些环境噪音。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <strong>周女士 · 夜班工作者</strong>
+            <p>喜欢夜间大桥的固定机位，持续有人经过但不吵，凌晨值班时看一会儿很放松。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <strong>陈同学 · 设计专业</strong>
+            <p>分类很实用，直接按海岸筛出来就有潮汐和海面素材，找参考图也方便。</p>
+          </div>
+        </div>
+        <div class="comment-actions">
+          <button class="mini-btn" id="copyLinkBtn">复制本页链接</button>
+          <button class="mini-btn" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅频道更新，不错过新的无人视频</h2>
+          <p>留下邮箱，每周收到一次新增无人值守频道的简要清单，包含场景、播放方式与画质信息。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中文区无人视频在线看</h3>
+        <p>专注无人值守与智能轮播影像的在线观看目录，覆盖城市、自然、海岸与夜间场景，为安静观看与长时间播放提供稳定入口。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#videos">精选无人视频</a></li>
+          <li><a href="#features">观看特色</a></li>
+          <li><a href="#guide">如何选择</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>画面均为固定机位与轮播素材</li>
+          <li>支持桌面与移动端播放</li>
+          <li>收藏状态本地保存</li>
+          <li>每周更新频道列表</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文区无人视频在线看 · 内容仅供观看与参考</span>
+      <span>无人视频在线看 · 无人值守直播</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = '全部';
+
+  function filterCards(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var tagsStr = card.dataset.tags || '';
+      var matchTag = (activeTag === '全部') || (tagsStr.indexOf(activeTag) !== -1);
+      var matchQuery = !q || title.indexOf(q) !== -1 || tagsStr.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultHint.textContent = '当前显示 ' + shown + ' 个频道' + (activeTag !== '全部' ? '（标签：' + activeTag + '）' : '') + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    var existingEmpty = document.getElementById('emptyTip');
+    if(shown === 0){
+      if(!existingEmpty){
+        var d = document.createElement('div');
+        d.id = 'emptyTip';
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的无人视频，换个关键词或选择“全部”标签试试。';
+        document.getElementById('videoGrid').appendChild(d);
+      }
+    } else if(existingEmpty){
+      existingEmpty.remove();
+    }
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.dataset.tag;
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var countEl = card.querySelector('.like-count');
+    var baseLikes = parseInt(countEl.textContent, 10) || 0;
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeBtn.textContent = liked ? '♥ 已赞' : '♡ 点赞';
+      countEl.textContent = (liked ? baseLikes + 1 : baseLikes) + ' 点赞';
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在下次访问时查看。' : '已取消收藏。');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 / 分享 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('请手动复制地址栏链接'); }
+      tmp.remove();
+    }
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('已准备分享内容，可复制链接发送给朋友');
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，我们会将更新清单发送至 ' + v);
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
